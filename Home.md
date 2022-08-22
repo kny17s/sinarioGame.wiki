@@ -1,1 +1,1 @@
-- ### [クレジット](https://github.com/kny17s/sinarioGame/wiki/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88)
+- ### [CREDIT](https://github.com/kny17s/sinarioGame/wiki/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88)
